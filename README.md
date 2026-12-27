@@ -7,6 +7,3 @@ An animated 3D simulation of a robotic arm with one prismatic and two revolute j
 
 ## Run it
 Open `RoboticArm.m` in MATLAB (or GNU Octave) and press Run.
-
-## Note
-The two `Lung_Cancer_*.ipynb` notebooks in this repo belong to a different project, [Lung_Cancer_Detection_ViT](https://github.com/S-Raha23/Lung_Cancer_Detection_ViT), and were uploaded here by mistake.
